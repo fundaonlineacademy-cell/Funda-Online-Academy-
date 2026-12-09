@@ -229,7 +229,7 @@
     if(document.getElementById('promotionCode'))return;
     const anchor=document.getElementById('fundaPaymentPlan');if(!anchor)return;
     const box=document.createElement('section');box.className='fundaPromoField';box.setAttribute('aria-label','Course promotion');
-    box.innerHTML='<label for="promotionCode">Promo code</label><div class="fundaPromoControls"><input id="promotionCode" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. BLACKNOV30"><button id="applyPromotion" type="button">Apply code</button><button id="removePromotion" type="button" class="fpRemove" hidden>Remove code</button></div><p id="promotionStatus" role="status" aria-live="polite">Enter your code before choosing a payment option. One promotion per application; previous-study benefits cannot be combined.</p>';
+    box.innerHTML='<label for="promotionCode">Promo code</label><div class="fundaPromoControls"><input id="promotionCode" maxlength="32" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="e.g. FUNDA40"><button id="applyPromotion" type="button">Apply code</button><button id="removePromotion" type="button" class="fpRemove" hidden>Remove code</button></div><p id="promotionStatus" role="status" aria-live="polite">Enter your code before choosing a payment option. One promotion per application; previous-study benefits cannot be combined.</p>';
     anchor.before(box);
     const input=document.getElementById('promotionCode'),apply=document.getElementById('applyPromotion'),remove=document.getElementById('removePromotion');
     input.value=promotionCode()||window.FundaCoursePromotion?.pendingCode?.()||'';remove.hidden=!promotionCode();
